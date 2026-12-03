@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T11:05:34.210938Z",
-  "events": [],
+  "updated_at": "2026-12-03T12:09:40.390434Z",
+  "events": [
+    {
+      "event_id": "20261203T120940390434Z-2454-new-to-plan_to_watch",
+      "detected_at": "2026-12-03T12:09:40.390434Z",
+      "mal_id": 2454,
+      "title": "Kimagure Orange☆Road: Ano Hi ni Kaeritai",
+      "previous_status": null,
+      "status": "plan_to_watch",
+      "score": 0,
+      "signals": [
+        "brief_needed"
+      ],
+      "mal_url": "https://myanimelist.net/anime/2454"
+    }
+  ],
   "ptw_exits_pending": {
     "2993": "20261119T210507650027Z-2993-plan_to_watch-to-dropped",
     "15583": "20261123T070402665270Z-15583-plan_to_watch-to-removed",
