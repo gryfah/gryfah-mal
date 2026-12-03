@@ -1,22 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T05:33:00.873195Z",
-  "events": [
-    {
-      "event_id": "20261126T060026309109Z-52081-plan_to_watch-to-completed",
-      "detected_at": "2026-11-26T06:00:26.309109Z",
-      "mal_id": 52081,
-      "title": "Edomae Elf",
-      "previous_status": "plan_to_watch",
-      "status": "completed",
-      "score": 6,
-      "signals": [
-        "next_up",
-        "post_watch"
-      ],
-      "mal_url": "https://myanimelist.net/anime/52081"
-    }
-  ],
+  "updated_at": "2026-12-03T06:07:05.396025Z",
+  "events": [],
   "ptw_exits_pending": {
     "2993": "20261119T210507650027Z-2993-plan_to_watch-to-dropped",
     "15583": "20261123T070402665270Z-15583-plan_to_watch-to-removed",
