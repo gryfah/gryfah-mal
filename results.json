@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:08:07.178599Z",
+  "updated_at": "2026-12-04T22:04:30.548369Z",
   "events": [
     {
       "event_id": "20261203T120940390434Z-2454-new-to-plan_to_watch",
@@ -14,6 +14,20 @@
         "brief_needed"
       ],
       "mal_url": "https://myanimelist.net/anime/2454"
+    },
+    {
+      "event_id": "20261204T220430548369Z-31798-plan_to_watch-to-completed",
+      "detected_at": "2026-12-04T22:04:30.548369Z",
+      "mal_id": 31798,
+      "title": "Kiznaiver",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 8,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/31798"
     }
   ],
   "ptw_exits_pending": {
