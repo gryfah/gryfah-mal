@@ -24902,6 +24902,28 @@
         "recorded_date": "2026-12-04",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "zom_100_drop_characters_arc_episodic_20261207": {
+        "id": "zom_100_drop_characters_arc_episodic_20261207",
+        "mal_ids": [
+          54112
+        ],
+        "title": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+        "kind": "work_specific_drop_explanation",
+        "verbatim": "karaktärer tilltalade mig inte, saknar en övergripande story arc och episodic format blev tröttsamt. droppar",
+        "interpretation": "Användaren drog serien: karaktärerna tilltalade honom inte, han saknade en båge som höll ihop serien och upplevde att episodupplägget blev tröttsamt.",
+        "limitations": [
+          "Självrapporterat dropp, inte ett betyg eller bekräftelse på att motsvarande status är synkad till MAL.",
+          "Gäller upplevelsen före droppet; antal sedda avsnitt är okänt.",
+          "Inte ett generellt avståndstagande från episodiska serier."
+        ],
+        "source": "explicit_user_statement_in_current_chat",
+        "source_message_id": "Sentinel_fd5252dbd398819189fecaef03738d95",
+        "recorded_date": "2026-12-07",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": [
+          "narrative_pacing_and_progression"
+        ]
       }
     }
   }
