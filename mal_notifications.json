@@ -32,6 +32,10 @@
       "20261204T220430548369Z-31798-plan_to_watch-to-completed": {
         "mal_id": 31798,
         "handled_at_utc": "2026-12-04T22:25:00.594Z"
+      },
+      "20261207T060429909196Z-54112-plan_to_watch-to-dropped": {
+        "mal_id": 54112,
+        "handled_at_utc": "2026-12-07T06:43:05Z"
       }
     },
     "post_watch": {
