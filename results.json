@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T05:01:42.206378Z",
+  "updated_at": "2026-12-07T06:04:29.909196Z",
   "events": [
     {
       "event_id": "20261203T120940390434Z-2454-new-to-plan_to_watch",
@@ -28,11 +28,25 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/31798"
+    },
+    {
+      "event_id": "20261207T060429909196Z-54112-plan_to_watch-to-dropped",
+      "detected_at": "2026-12-07T06:04:29.909196Z",
+      "mal_id": 54112,
+      "title": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+      "previous_status": "plan_to_watch",
+      "status": "dropped",
+      "score": 0,
+      "signals": [
+        "next_up"
+      ],
+      "mal_url": "https://myanimelist.net/anime/54112"
     }
   ],
   "ptw_exits_pending": {
     "2993": "20261119T210507650027Z-2993-plan_to_watch-to-dropped",
     "15583": "20261123T070402665270Z-15583-plan_to_watch-to-removed",
-    "51122": "20261123T070402665270Z-51122-plan_to_watch-to-removed"
+    "51122": "20261123T070402665270Z-51122-plan_to_watch-to-removed",
+    "54112": "20261207T060429909196Z-54112-plan_to_watch-to-dropped"
   }
 }
