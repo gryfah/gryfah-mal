@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T15:04:45.481416Z",
+  "updated_at": "2026-12-08T16:05:34.197383Z",
   "events": [
     {
       "event_id": "20261203T120940390434Z-2454-new-to-plan_to_watch",
@@ -41,6 +41,19 @@
         "next_up"
       ],
       "mal_url": "https://myanimelist.net/anime/54112"
+    },
+    {
+      "event_id": "20261208T160534197383Z-41930-new-to-plan_to_watch",
+      "detected_at": "2026-12-08T16:05:34.197383Z",
+      "mal_id": 41930,
+      "title": "Kamisama ni Natta Hi",
+      "previous_status": null,
+      "status": "plan_to_watch",
+      "score": 0,
+      "signals": [
+        "brief_needed"
+      ],
+      "mal_url": "https://myanimelist.net/anime/41930"
     }
   ],
   "ptw_exits_pending": {
