@@ -61,6 +61,13 @@
         "handled_at_utc": "2026-12-04T22:48:05Z",
         "method": "post_watch_event_processed_in_current_chat",
         "notification_delivery": "not_verified"
+      },
+      "20261209T140453442714Z-35677-plan_to_watch-to-completed": {
+        "mal_id": 35677,
+        "handled_at_utc": "2026-12-09T14:48:08.551635+00:00",
+        "method": "verified_dot_chat_delivery",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_52f7d02807048191b77b03a6139f20e0"
       }
     }
   }
