@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:34:44.722943Z",
+  "updated_at": "2026-12-09T14:04:53.442714Z",
   "events": [
     {
       "event_id": "20261203T120940390434Z-2454-new-to-plan_to_watch",
@@ -54,6 +54,20 @@
         "brief_needed"
       ],
       "mal_url": "https://myanimelist.net/anime/41930"
+    },
+    {
+      "event_id": "20261209T140453442714Z-35677-plan_to_watch-to-completed",
+      "detected_at": "2026-12-09T14:04:53.442714Z",
+      "mal_id": 35677,
+      "title": "Liz to Aoi Tori",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 8,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/35677"
     }
   ],
   "ptw_exits_pending": {
