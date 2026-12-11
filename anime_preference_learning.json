@@ -24944,6 +24944,26 @@
         "recorded_date": "2026-12-09",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_food_court_friendship_duo_20261211": {
+        "id": "post_watch_food_court_friendship_duo_20261211",
+        "mal_ids": [
+          60508
+        ],
+        "title": "Food Court de, Mata Ashita.",
+        "event_id": "20261211T200804282184Z-60508-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "fanns vissa toppar och man kunde verkligen läsa vänskapen i två som funkar ihop. men genomgående samma duo",
+        "interpretation": "Fredrik såg vissa toppar och upplevde att de två fungerar tillsammans på ett sätt som gör vänskapen trovärdig. Samtidigt läste han duon som genomgående densamma snarare än som en relation som förändrades under de sex avsnitten.",
+        "limitations": [
+          "Verkspecifik reaktion på en avslutad titel med MAL-betyg 7/10, inte uttryckligen en fullständig betygsmotivering.",
+          "Det etablerar inte att en statisk duo, lågmäld ton eller ett episodiskt format generellt är en svaghet."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_f8544b74edcc8191ab3a677d0c122c15",
+        "recorded_date": "2026-12-11",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
