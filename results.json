@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:03:15.608592Z",
+  "updated_at": "2026-12-11T23:09:11.656537Z",
   "events": [
-    {
-      "event_id": "20261204T220430548369Z-31798-plan_to_watch-to-completed",
-      "detected_at": "2026-12-04T22:04:30.548369Z",
-      "mal_id": 31798,
-      "title": "Kiznaiver",
-      "previous_status": "plan_to_watch",
-      "status": "completed",
-      "score": 8,
-      "signals": [
-        "next_up",
-        "post_watch"
-      ],
-      "mal_url": "https://myanimelist.net/anime/31798"
-    },
     {
       "event_id": "20261207T060429909196Z-54112-plan_to_watch-to-dropped",
       "detected_at": "2026-12-07T06:04:29.909196Z",
