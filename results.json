@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:04:45.105588Z",
+  "updated_at": "2026-12-12T11:01:45.623628Z",
   "events": [
     {
       "event_id": "20261207T060429909196Z-54112-plan_to_watch-to-dropped",
@@ -55,6 +55,19 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/60508"
+    },
+    {
+      "event_id": "20261212T110145623628Z-63735-new-to-plan_to_watch",
+      "detected_at": "2026-12-12T11:01:45.623628Z",
+      "mal_id": 63735,
+      "title": "Boku no Kokoro no Yabai Yatsu 3rd Season",
+      "previous_status": null,
+      "status": "plan_to_watch",
+      "score": 0,
+      "signals": [
+        "brief_needed"
+      ],
+      "mal_url": "https://myanimelist.net/anime/63735"
     }
   ],
   "ptw_exits_pending": {
