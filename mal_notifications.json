@@ -50,6 +50,13 @@
         "method": "verified_dot_chat_delivery",
         "room_id": "6b134476559883eb95e6a54d49a4ef82",
         "message_id": "Sentinel_8644dddbc9148191b6b077d694bbe94c"
+      },
+      "20261214T220503864616Z-14741-plan_to_watch-to-completed": {
+        "mal_id": 14741,
+        "handled_at_utc": "2026-12-14T21:14:00.206170Z",
+        "method": "verified_manual_titled_recommendation_user_chose",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_e154b32db6208191a460b978905c47d1"
       }
     },
     "post_watch": {
@@ -89,6 +96,13 @@
         "method": "verified_dot_chat_delivery",
         "room_id": "6b134476559883eb95e6a54d49a4ef82",
         "message_id": "Sentinel_c9b0d02567a48191b856abbe8ab5abf4"
+      },
+      "20261214T220503864616Z-14741-plan_to_watch-to-completed": {
+        "mal_id": 14741,
+        "handled_at_utc": "2026-12-14T21:24:30.669407Z",
+        "method": "verified_manual_dot_chat_delivery",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_7a5e2f9634cc8191a41995736f149bc6"
       }
     }
   }
