@@ -24964,6 +24964,26 @@
         "recorded_date": "2026-12-11",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_chunibyo_s1_laughter_warmth_20261214": {
+        "id": "post_watch_chunibyo_s1_laughter_warmth_20261214",
+        "mal_ids": [
+          14741
+        ],
+        "title": "Chuunibyou demo Koi ga Shitai!",
+        "event_id": "20261214T220503864616Z-14741-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "jag ger s1 en 8 I alla fall. den gav mig skratt och hjärtvärme.",
+        "interpretation": "Fredrik säger att första säsongen gav honom skratt och hjärtvärme; betyget är 8/10.",
+        "limitations": [
+          "Gäller första säsongen, inte Ren eller Take On Me.",
+          "Inget särskilt skämt, avsnitt eller hantverksgrepp pekades ut som betygsskäl."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_67e31299db6c8191880e1000273285c7",
+        "recorded_date": "2026-12-14",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
