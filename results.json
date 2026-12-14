@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T21:02:30.806138Z",
+  "updated_at": "2026-12-14T22:05:03.864616Z",
   "events": [
     {
       "event_id": "20261208T160534197383Z-41930-new-to-plan_to_watch",
@@ -55,6 +55,20 @@
         "brief_needed"
       ],
       "mal_url": "https://myanimelist.net/anime/63735"
+    },
+    {
+      "event_id": "20261214T220503864616Z-14741-plan_to_watch-to-completed",
+      "detected_at": "2026-12-14T22:05:03.864616Z",
+      "mal_id": 14741,
+      "title": "Chuunibyou demo Koi ga Shitai!",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 8,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/14741"
     }
   ],
   "ptw_exits_pending": {
