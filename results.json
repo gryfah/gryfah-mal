@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T21:10:03.853374Z",
+  "updated_at": "2026-12-15T22:02:55.381993Z",
   "events": [
     {
       "event_id": "20261209T140453442714Z-35677-plan_to_watch-to-completed",
@@ -56,6 +56,19 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/14741"
+    },
+    {
+      "event_id": "20261215T220255381993Z-345-new-to-plan_to_watch",
+      "detected_at": "2026-12-15T22:02:55.381993Z",
+      "mal_id": 345,
+      "title": "Eikoku Koi Monogatari Emma",
+      "previous_status": null,
+      "status": "plan_to_watch",
+      "score": 0,
+      "signals": [
+        "brief_needed"
+      ],
+      "mal_url": "https://myanimelist.net/anime/345"
     }
   ],
   "ptw_exits_pending": {
