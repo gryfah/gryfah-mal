@@ -1,0 +1,128 @@
+name: MAL Write - Add to PTW
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  add:
+    if: >-
+      github.actor == 'gryfah' &&
+      github.event.issue.user.login == 'gryfah' &&
+      github.event.issue.title == 'MAL: add_to_ptw' &&
+      github.event.issue.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate request and add anime to PTW
+        id: mal
+        env:
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          MAL_CLIENT_SECRET: ${{ secrets.MAL_CLIENT_SECRET }}
+          MAL_REFRESH_TOKEN: ${{ secrets.MAL_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.parse, urllib.request, urllib.error
+
+          def report(message):
+              with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                  print("result=" + message, file=out)
+              print(message)
+
+          def fail(message):
+              report(message)
+              raise SystemExit(1)
+
+          with open(os.environ["GITHUB_EVENT_PATH"]) as source:
+              issue = json.load(source)["issue"]
+          body = (issue.get("body") or "").strip()
+          if not re.fullmatch(r"[1-9][0-9]{0,9}", body):
+              fail("Invalid request: issue body must contain only one numeric MAL anime ID.")
+          anime_id = int(body)
+          names = ("MAL_CLIENT_ID", "MAL_CLIENT_SECRET", "MAL_REFRESH_TOKEN")
+          if any(not os.environ.get(name) for name in names):
+              fail("Missing MAL configuration; no list changes performed.")
+
+          def request_json(stage, url, method="GET", headers=None, form=None):
+              data = None if form is None else urllib.parse.urlencode(form).encode()
+              headers = dict(headers or {})
+              if data is not None:
+                  headers["Content-Type"] = "application/x-www-form-urlencoded"
+              request = urllib.request.Request(url, data=data, headers=headers, method=method)
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      result = json.load(response)
+                  if not isinstance(result, dict):
+                      fail(stage + ": unexpected response format.")
+                  return result
+              except urllib.error.HTTPError as error:
+                  fail(f"{stage}: HTTP {error.code}.")
+              except (OSError, ValueError):
+                  fail(stage + ": connection or response error.")
+
+          token = request_json("OAuth refresh", "https://myanimelist.net/v1/oauth2/token",
+              method="POST", form={
+                  "client_id": os.environ["MAL_CLIENT_ID"],
+                  "client_secret": os.environ["MAL_CLIENT_SECRET"],
+                  "refresh_token": os.environ["MAL_REFRESH_TOKEN"],
+                  "grant_type": "refresh_token",
+              })
+          access = token.get("access_token")
+          if not isinstance(access, str) or not access:
+              fail("No access token returned.")
+          headers = {"Authorization": "Bearer " + access, "Cache-Control": "no-cache"}
+          api = "https://api.myanimelist.net/v2"
+          account = request_json("Account check", api + "/users/@me", headers=headers)
+          if str(account.get("name", "")).casefold() != "gryfah":
+              fail("Wrong MAL account; no list changes performed.")
+
+          detail_url = f"{api}/anime/{anime_id}?fields=my_list_status"
+          def current_status(stage):
+              detail = request_json(stage, detail_url, headers=headers)
+              if detail.get("id") != anime_id:
+                  fail(stage + ": anime ID mismatch.")
+              state = detail.get("my_list_status")
+              if state is None:
+                  return None
+              if not isinstance(state, dict) or state.get("status") not in {
+                  "watching", "completed", "on_hold", "dropped", "plan_to_watch"
+              }:
+                  fail(stage + ": unknown existing list status; refusing to write.")
+              return state["status"]
+
+          state = current_status("Pre-write check")
+          if state == "plan_to_watch":
+              report(f"MAL ID {anime_id}: already on PTW; no change needed.")
+          elif state is not None:
+              fail(f"MAL ID {anime_id}: existing status {state}; preserved.")
+          else:
+              updated = request_json("PTW write (verify MAL before retrying on error)",
+                  f"{api}/anime/{anime_id}/my_list_status", method="PATCH",
+                  headers=headers, form={"status": "plan_to_watch"})
+              if updated.get("status") != "plan_to_watch":
+                  fail("Unexpected write response; verify MAL before retrying.")
+              if current_status("Read-back verification") != "plan_to_watch":
+                  fail("Read-back did not confirm PTW; verify MAL before retrying.")
+              report(f"MAL ID {anime_id}: added to PTW and verified directly on MAL.")
+          PY
+
+      - name: Report result to the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RESULT: ${{ steps.mal.outputs.result }}
+          OUTCOME: ${{ steps.mal.outcome }}
+        run: |
+          set -euo pipefail
+          if [ -z "$RESULT" ]; then
+            RESULT="MAL operation did not return a result. Check the Actions run; do not assume the write succeeded or retry blindly."
+          fi
+          gh issue comment "$ISSUE_NUMBER" --body "$RESULT"
+          if [ "$OUTCOME" = "success" ]; then
+            gh issue close "$ISSUE_NUMBER"
+          fi
