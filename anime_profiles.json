@@ -1144,6 +1144,36 @@
       "researched_at_utc": "2026-11-07T20:12:41.538Z",
       "uncertainties": []
     },
+    "345": {
+      "mal_id": 345,
+      "title": "Eikoku Koi Monogatari Emma",
+      "profile_status": "complete",
+      "researched_at_utc": "2026-12-15T22:48:04.992Z",
+      "synopsis": "I det sena 1800-talets London träffar William Jones sin gamla guvernants hushållerska Emma. De dras till varandra, men hans välbärgade familj förväntar sig att han gifter sig på ett sätt som höjer deras ställning. Ett privat intresse får därmed följder i bådas offentliga liv.",
+      "themes": [
+        "Ömsesidig längtan",
+        "Klass och social rörlighet",
+        "Plikt mot familjen kontra egna val"
+      ],
+      "tone": [
+        "Lågmäld periodromans",
+        "Vemod",
+        "Återhållet relationsdrama"
+      ],
+      "pacing_and_structure": "Första tv-säsongen från 2005, 12 avsnitt. En genomgående romans där möten och sociala förpliktelser gradvis höjer insatsen. Huvudhistorien fortsätter i den separata andra säsongen från 2007.",
+      "character_dynamics": "William söker Emmas sällskap, men familjens förväntningar på honom och hennes ställning som anställd gör att de inte kan närma sig varandra på samma villkor. Även när känslorna är ömsesidiga är handlingsutrymmet ojämnt.",
+      "distinctive_features": "Bygger på Kaoru Moris manga. Det viktorianska London fungerar som mer än dekor: hushållsarbete, familjens ambitioner och umgängeskoder sätter gränser för när de kan träffas och hur de får uppträda.",
+      "comparison_cues": [
+        "För en smäktande men återhållen kärlekshistoria: hindret är inte osäkerhet om själva dragningen, utan vad det kostar att agera på den.",
+        "Kontrast till maboroshi: där gör en övernaturlig regel förändring farlig, här är det klassordningen som gör det."
+      ],
+      "uncertainties": [],
+      "sources": [
+        "https://en.pierrot.jp/archive/2005/tv00_21.html",
+        "https://pierrot.jp/archive/2005/tv00_25.html",
+        "https://yenpress.com/titles/9780316302234-emma-vol-1"
+      ]
+    },
     "366": {
       "mal_id": 366,
       "title": "AIKa",
