@@ -1,0 +1,65 @@
+name: MAL OAuth check
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.actor == 'gryfah'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify token refresh and account (read only)
+        env:
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          MAL_CLIENT_SECRET: ${{ secrets.MAL_CLIENT_SECRET }}
+          MAL_REFRESH_TOKEN: ${{ secrets.MAL_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.parse
+          import urllib.request
+          import urllib.error
+
+          names = ("MAL_CLIENT_ID", "MAL_CLIENT_SECRET", "MAL_REFRESH_TOKEN")
+          missing = [name for name in names if not os.environ.get(name)]
+          if missing:
+              raise SystemExit("Missing GitHub secrets: " + ", ".join(missing))
+
+          def request_json(stage, request):
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  raise SystemExit(f"{stage} failed: HTTP {error.code}") from None
+              except (OSError, ValueError):
+                  raise SystemExit(f"{stage} failed: connection or response error") from None
+
+          data = urllib.parse.urlencode({
+              "client_id": os.environ["MAL_CLIENT_ID"],
+              "client_secret": os.environ["MAL_CLIENT_SECRET"],
+              "refresh_token": os.environ["MAL_REFRESH_TOKEN"],
+              "grant_type": "refresh_token",
+          }).encode()
+          result = request_json("OAuth refresh", urllib.request.Request(
+              "https://myanimelist.net/v1/oauth2/token",
+              data=data,
+              headers={"Content-Type": "application/x-www-form-urlencoded"},
+          ))
+          access = result.get("access_token")
+          if not access:
+              raise SystemExit("OAuth refresh returned no access token")
+          print("OAuth refresh: OK")
+
+          account = request_json("Account verification", urllib.request.Request(
+              "https://api.myanimelist.net/v2/users/@me",
+              headers={"Authorization": "Bearer " + access},
+          ))
+          if str(account.get("name", "")).casefold() != "gryfah":
+              raise SystemExit("Unexpected MAL account; no list changes performed")
+          print("MAL account gryfah: verified")
+          print("Read-only verification complete; no anime list changes.")
+          PY
