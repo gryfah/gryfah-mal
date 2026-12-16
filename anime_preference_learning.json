@@ -24984,6 +24984,26 @@
         "recorded_date": "2026-12-14",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_orange_road_craft_without_franchise_20261216": {
+        "id": "post_watch_orange_road_craft_without_franchise_20261216",
+        "mal_ids": [
+          2454
+        ],
+        "title": "Kimagure Orange☆Road: Ano Hi ni Kaeritai",
+        "event_id": "20261216T160032524290Z-2454-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "jag har ingen relation till ip och berättelsen ger mig inget I sig pga det. Men jag noterade det genuina hantverket och när man läst på är den en märklig upplevelse värd att se. 7/10",
+        "interpretation": "Fredrik gav filmen 7/10. Utan en tidigare relation till IP:t gav berättelsen honom inget i sig; han uppskattade det genuina hantverket och tyckte att filmen efter bakgrundsläsning blev en märklig upplevelse värd att se. Han läste filmen som ett kammarspel och en närmast metateatral granskning av seriens utdragna kärlekstriangel.",
+        "limitations": [
+          "Gäller just den första Orange Road-filmen; inte ett omdöme om tv-serien eller en generell regel mot franchise-filmer.",
+          "Den uppskattade formen ska inte förväxlas med emotionellt engagemang i själva romansen."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_9874f240a8608191b5d1c57dbaaf42b6",
+        "recorded_date": "2026-12-16",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
