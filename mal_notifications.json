@@ -117,6 +117,13 @@
         "method": "verified_manual_dot_chat_delivery",
         "room_id": "6b134476559883eb95e6a54d49a4ef82",
         "message_id": "Sentinel_d9762ffcac2c81919a41af1a7f755ce3"
+      },
+      "20261218T220535881638Z-59675-plan_to_watch-to-completed": {
+        "mal_id": 59675,
+        "handled_at_utc": "2026-12-18T22:48:04.645223+00:00",
+        "method": "verified_dot_chat_delivery",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_422101b822a881919010f07f72402f25"
       }
     }
   }
