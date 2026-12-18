@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:06:11.733636Z",
+  "updated_at": "2026-12-18T22:05:35.881638Z",
   "events": [
     {
       "event_id": "20261212T110145623628Z-63735-new-to-plan_to_watch",
@@ -68,6 +68,20 @@
         "brief_needed"
       ],
       "mal_url": "https://myanimelist.net/anime/65778"
+    },
+    {
+      "event_id": "20261218T220535881638Z-59675-plan_to_watch-to-completed",
+      "detected_at": "2026-12-18T22:05:35.881638Z",
+      "mal_id": 59675,
+      "title": "Apocalypse Hotel",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 8,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/59675"
     }
   ],
   "ptw_exits_pending": {
