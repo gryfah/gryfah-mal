@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:06:35.505678Z",
+  "updated_at": "2026-12-18T18:05:04.135010Z",
   "events": [
     {
       "event_id": "20261211T200804282184Z-60508-plan_to_watch-to-completed",
@@ -69,6 +69,19 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/2454"
+    },
+    {
+      "event_id": "20261218T180504135010Z-65778-new-to-plan_to_watch",
+      "detected_at": "2026-12-18T18:05:04.135010Z",
+      "mal_id": 65778,
+      "title": "Hoshi Tabi Shounen",
+      "previous_status": null,
+      "status": "plan_to_watch",
+      "score": 0,
+      "signals": [
+        "brief_needed"
+      ],
+      "mal_url": "https://myanimelist.net/anime/65778"
     }
   ],
   "ptw_exits_pending": {
