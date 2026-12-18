@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:00:13.195086Z",
+  "updated_at": "2026-12-18T21:06:11.733636Z",
   "events": [
-    {
-      "event_id": "20261211T200804282184Z-60508-plan_to_watch-to-completed",
-      "detected_at": "2026-12-11T20:08:04.282184Z",
-      "mal_id": 60508,
-      "title": "Food Court de, Mata Ashita.",
-      "previous_status": "plan_to_watch",
-      "status": "completed",
-      "score": 7,
-      "signals": [
-        "next_up",
-        "post_watch"
-      ],
-      "mal_url": "https://myanimelist.net/anime/60508"
-    },
     {
       "event_id": "20261212T110145623628Z-63735-new-to-plan_to_watch",
       "detected_at": "2026-12-12T11:01:45.623628Z",
