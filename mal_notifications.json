@@ -64,6 +64,13 @@
         "method": "verified_three_pick_ptw_recommendation",
         "room_id": "6b134476559883eb95e6a54d49a4ef82",
         "message_id": "Sentinel_2965ead77b34819190b961dd0a2f279a"
+      },
+      "20261218T220535881638Z-59675-plan_to_watch-to-completed": {
+        "mal_id": 59675,
+        "handled_at_utc": "2026-12-18T22:51:19.457479+00:00",
+        "method": "verified_dot_chat_delivery",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_08e5cb1563e88191971f9a094f05f468"
       }
     },
     "post_watch": {
