@@ -25004,6 +25004,26 @@
         "recorded_date": "2026-12-16",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_apocalypse_hotel_lasting_impact_20261218": {
+        "id": "post_watch_apocalypse_hotel_lasting_impact_20261218",
+        "mal_ids": [
+          59675
+        ],
+        "title": "Apocalypse Hotel",
+        "event_id": "20261218T220535881638Z-59675-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "det senare. och jag såg för övrigt ep 11 efter 12 vilket gav ett bra avslut. knappt ett ord i hela ep, bara eftertanke. serien i sig är en 7. 6 om man enbart ska se till manus och premiss, men den väckte känslor tankar snack efterforskningar och då blir den en 8. nåt som gjorde avttyck",
+        "interpretation": "Fredrik läste Yachiyo som någon som redan fått ett nytt liv utan att riktigt märka det. Han såg avsnitt 11 efter 12 och uppskattade den nästan ordlösa eftertanken som avslut. Han skilde på manus och premiss (6), serien i sig (7) och helhetsbetyget 8 eftersom den väckte känslor, tankar, samtal och efterforskningar.",
+        "limitations": [
+          "Visningsordningen var Fredriks egen, inte ett påstående om officiell ordning eller en generell preferens.",
+          "Sexan och sjuan är delomdömen, inte alternativa MAL-betyg."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_183113ed4fc081919fdd5629663f230f",
+        "recorded_date": "2026-12-18",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
