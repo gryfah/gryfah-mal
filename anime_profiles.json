@@ -25039,6 +25039,38 @@
         "https://bocchi.rocks/hoshinoashiato/news/?article_id=71600",
         "https://www.crunchyroll.com/news/latest/2026/11/1/bocchi-the-rock-prequel-anime-film-announced-for-2027"
       ]
+    },
+    "65778": {
+      "mal_id": 65778,
+      "title": "Hoshi Tabi Shounen",
+      "profile_status": "complete",
+      "researched_at_utc": "2026-12-18T18:56:20Z",
+      "synopsis": "Den sömnlöse pojken 303 arbetar som resenär för Planetarium Ghost Travel. Han besöker planeter där de flesta invånarna har somnat och dokumenterar den kultur som finns kvar.",
+      "themes": [
+        "Minnet av platser och levnadssätt",
+        "Att bevara en kultur när människorna inte längre håller den vid liv",
+        "Ensamhet och nattligt resande"
+      ],
+      "tone": [
+        "Stillsam och drömlik i förlagets presentation",
+        "Science fiction med fantasyinslag"
+      ],
+      "pacing_and_structure": "Mangaadapterad tv-serie aviserad till 2027. Resorna mellan planeter är utgångspunkten; avsnittens tempo och upplägg är ännu inte verifierade.",
+      "character_dynamics": "303 är den sömnlöse betraktaren i en värld där de flesta på planeterna han besöker sover. Övriga relationers roll i tv-versionen är inte fastställd i presentationen.",
+      "distinctive_features": "Yūta Murano regisserar och står för seriekompositionen hos Ajia-do, med musik av Yukari Hashimoto. Pan Megumi gör rösten till 303.",
+      "comparison_cues": [
+        "Apocalypse Hotel: Yachiyo håller en verksamhet vid liv för framtida gäster; 303 bevarar spåren av dem som redan varit där.",
+        "Yokohama Kaidashi Kikou: världsförändring genom vardagens kvarvarande detaljer snarare än genom ett katastrofspektakel."
+      ],
+      "uncertainties": [
+        "Exakt premiärdag och antal avsnitt är inte offentliggjorda i använda källor.",
+        "Ton och struktur beskriver premiss och teaser, inte den färdiga serien."
+      ],
+      "sources": [
+        "https://pie.co.jp/news/4892364/",
+        "https://comics.pie.co.jp/series/hoshitabi/",
+        "https://www.youtube.com/watch?v=KlWt-uUQgzo"
+      ]
     }
   }
 }
