@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:07:58.251226Z",
+  "updated_at": "2026-12-21T22:10:15.443223Z",
   "events": [
-    {
-      "event_id": "20261214T220503864616Z-14741-plan_to_watch-to-completed",
-      "detected_at": "2026-12-14T22:05:03.864616Z",
-      "mal_id": 14741,
-      "title": "Chuunibyou demo Koi ga Shitai!",
-      "previous_status": "plan_to_watch",
-      "status": "completed",
-      "score": 8,
-      "signals": [
-        "next_up",
-        "post_watch"
-      ],
-      "mal_url": "https://myanimelist.net/anime/14741"
-    },
     {
       "event_id": "20261215T220255381993Z-345-new-to-plan_to_watch",
       "detected_at": "2026-12-15T22:02:55.381993Z",
@@ -69,6 +55,20 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/59675"
+    },
+    {
+      "event_id": "20261221T221015443223Z-345-plan_to_watch-to-completed",
+      "detected_at": "2026-12-21T22:10:15.443223Z",
+      "mal_id": 345,
+      "title": "Eikoku Koi Monogatari Emma",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 7,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/345"
     }
   ],
   "ptw_exits_pending": {
