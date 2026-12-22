@@ -25024,6 +25024,26 @@
         "recorded_date": "2026-12-18",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_emma_s1_s2_romantic_progression_20261222": {
+        "id": "post_watch_emma_s1_s2_romantic_progression_20261222",
+        "mal_ids": [
+          345
+        ],
+        "title": "Eikoku Koi Monogatari Emma (S1; jämförelse med S2)",
+        "event_id": "20261221T221015443223Z-345-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "jag ville följa dem vidare, och det var modigt att de slutade säsongen på detta sätt med ett avsked. däremot var s2 I princip mer av samma och slutade med önskan om giftermål men inte mer. hade hellre sett giftermål tidigare och fått följa hur det utvecklade sig",
+        "interpretation": "Fredrik ville fortsätta följa huvudparet efter S1 och uppskattade att avskedet fick utgöra ett modigt säsongsslut. Han upplevde S2 som mer av samma och önskade att giftermålet hade inträffat tidigare för att få följa relationens vidare utveckling.",
+        "limitations": [
+          "S1 är registrerad som 7/10; inget separat betyg för S2 angivet eller registrerat i synken.",
+          "Inte en generell preferens att alla romanser ska sluta med äktenskap; här gäller kritiken vad serien valde att ägna sin andra säsong åt."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_d655cf4da5a881918515c67118b00c6a",
+        "recorded_date": "2026-12-22",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
