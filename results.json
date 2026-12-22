@@ -1,20 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:07:43.578459Z",
+  "updated_at": "2026-12-22T22:04:46.429119Z",
   "events": [
-    {
-      "event_id": "20261215T220255381993Z-345-new-to-plan_to_watch",
-      "detected_at": "2026-12-15T22:02:55.381993Z",
-      "mal_id": 345,
-      "title": "Eikoku Koi Monogatari Emma",
-      "previous_status": null,
-      "status": "plan_to_watch",
-      "score": 0,
-      "signals": [
-        "brief_needed"
-      ],
-      "mal_url": "https://myanimelist.net/anime/345"
-    },
     {
       "event_id": "20261216T160032524290Z-2454-plan_to_watch-to-completed",
       "detected_at": "2026-12-16T16:00:32.524290Z",
@@ -69,6 +56,20 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/345"
+    },
+    {
+      "event_id": "20261222T220446429119Z-3152-plan_to_watch-to-completed",
+      "detected_at": "2026-12-22T22:04:46.429119Z",
+      "mal_id": 3152,
+      "title": "Down Load: Namu Amida Butsu wa Ai no Uta",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 7,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/3152"
     }
   ],
   "ptw_exits_pending": {
