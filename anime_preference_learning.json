@@ -25044,6 +25044,26 @@
         "recorded_date": "2026-12-22",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_download_animation_jam_20261223": {
+        "id": "post_watch_download_animation_jam_20261223",
+        "mal_ids": [
+          3152
+        ],
+        "title": "Down Load: Namu Amida Butsu wa Ai no Uta",
+        "event_id": "20261222T220446429119Z-3152-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "skulle säga det senare. man satt med öppna ögon tog in allt, men den går aldrig över en I retrospektiv väldigt cool jam session",
+        "interpretation": "Fredrik valde beskrivningen av filmen som en samling fantastiska sekvenser snarare än en lika fantastisk helhet. Han var fullt uppmärksam på den visuella upplevelsen men betraktar den i efterhand som en mycket cool jam session, inte som en sammanhängande estetisk helhet. MAL-betyg 7/10.",
+        "limitations": [
+          "Avser specifikt Down Load; innebär inte att experimentella antologier eller stilmässigt skiftande verk generellt är svaga.",
+          "Jämförelsen med Spriggan är Animeus tolkning, inte ett uttryckligt generellt krav från Fredrik."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_b8cc01865f588191b344f3fa3c8e88fc",
+        "recorded_date": "2026-12-23",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
