@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T21:06:22.918458Z",
+  "updated_at": "2026-12-23T22:08:52.497255Z",
   "events": [
     {
       "event_id": "20261218T180504135010Z-65778-new-to-plan_to_watch",
@@ -56,12 +56,26 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/3152"
+    },
+    {
+      "event_id": "20261223T220852497255Z-31771-plan_to_watch-to-dropped",
+      "detected_at": "2026-12-23T22:08:52.497255Z",
+      "mal_id": 31771,
+      "title": "Amanchu!",
+      "previous_status": "plan_to_watch",
+      "status": "dropped",
+      "score": 0,
+      "signals": [
+        "next_up"
+      ],
+      "mal_url": "https://myanimelist.net/anime/31771"
     }
   ],
   "ptw_exits_pending": {
     "2993": "20261119T210507650027Z-2993-plan_to_watch-to-dropped",
     "15583": "20261123T070402665270Z-15583-plan_to_watch-to-removed",
     "51122": "20261123T070402665270Z-51122-plan_to_watch-to-removed",
-    "54112": "20261207T060429909196Z-54112-plan_to_watch-to-dropped"
+    "54112": "20261207T060429909196Z-54112-plan_to_watch-to-dropped",
+    "31771": "20261223T220852497255Z-31771-plan_to_watch-to-dropped"
   }
 }
