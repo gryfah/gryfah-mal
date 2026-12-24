@@ -92,6 +92,13 @@
         "method": "verified_dot_chat_delivery",
         "room_id": "6b134476559883eb95e6a54d49a4ef82",
         "message_id": "Sentinel_7c42fec3e6fc81918ebe3169e7559732"
+      },
+      "20261224T000525669378Z-52211-plan_to_watch-to-removed": {
+        "mal_id": 52211,
+        "handled_at_utc": "2026-12-24T00:48:26.238397+00:00",
+        "method": "verified_dot_chat_delivery",
+        "room_id": "6b134476559883eb95e6a54d49a4ef82",
+        "message_id": "Sentinel_ff566cdd07608191b95a1d095299ddab"
       }
     },
     "post_watch": {
