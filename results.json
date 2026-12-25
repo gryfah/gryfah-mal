@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:02:13.481420Z",
+  "updated_at": "2026-12-25T21:05:01.675822Z",
   "events": [
     {
       "event_id": "20261218T220535881638Z-59675-plan_to_watch-to-completed",
@@ -69,6 +69,19 @@
         "next_up"
       ],
       "mal_url": "https://myanimelist.net/anime/52211"
+    },
+    {
+      "event_id": "20261225T210501675822Z-6098-plan_to_watch-to-removed",
+      "detected_at": "2026-12-25T21:05:01.675822Z",
+      "mal_id": 6098,
+      "title": "Sora no Manimani",
+      "previous_status": "plan_to_watch",
+      "status": null,
+      "score": null,
+      "signals": [
+        "next_up"
+      ],
+      "mal_url": "https://myanimelist.net/anime/6098"
     }
   ],
   "ptw_exits_pending": {
@@ -77,6 +90,7 @@
     "51122": "20261123T070402665270Z-51122-plan_to_watch-to-removed",
     "54112": "20261207T060429909196Z-54112-plan_to_watch-to-dropped",
     "31771": "20261223T220852497255Z-31771-plan_to_watch-to-dropped",
-    "52211": "20261224T000525669378Z-52211-plan_to_watch-to-removed"
+    "52211": "20261224T000525669378Z-52211-plan_to_watch-to-removed",
+    "6098": "20261225T210501675822Z-6098-plan_to_watch-to-removed"
   }
 }
