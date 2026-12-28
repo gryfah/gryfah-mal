@@ -25064,6 +25064,27 @@
         "recorded_date": "2026-12-23",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_bakuen_comedy_mismatch_20261228": {
+        "id": "post_watch_bakuen_comedy_mismatch_20261228",
+        "mal_ids": [
+          51958
+        ],
+        "title": "Kono Subarashii Sekai ni Bakuen wo!",
+        "event_id": "20261227T230117664692Z-51958-new-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "egentligen inte. var ett misstag kanske se denna först men samtidigt fick jag en känsla av vilken komik resten av serien bars av och den var inte min wibe",
+        "interpretation": "Fredrik upplevde inte att relationen mellan Megumin och Yunyun gav en ny dimension åt Megumin. Han ser en möjlig nackdel i att ha börjat med förhistorien, men fick ändå en känsla av franchisens komiska stil och upplevde att den inte passade honom. Bakuen är registrerad som 6/10.",
+        "limitations": [
+          "Avser den faktiskt sedda förhistorien och Fredriks intryck av franchisens humor; inget betyg eller omdöme efter fullständig visning av huvudserien är fastställt här.",
+          "Inget generellt avståndstagande från komedi, animeparodier eller isekai; den specifika humorns detaljer är inte uttryckligen preciserade av Fredrik.",
+          "Att huvudseriens gruppdynamik är starkare är Animeus tolkning, inte användarens eget omdöme."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_47a4bd1a7ff081919d78d608f645224d",
+        "recorded_date": "2026-12-28",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
