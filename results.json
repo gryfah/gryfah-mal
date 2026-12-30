@@ -1,20 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:05:51.306991Z",
+  "updated_at": "2026-12-30T23:08:09.715984Z",
   "events": [
-    {
-      "event_id": "20261223T220852497255Z-31771-plan_to_watch-to-dropped",
-      "detected_at": "2026-12-23T22:08:52.497255Z",
-      "mal_id": 31771,
-      "title": "Amanchu!",
-      "previous_status": "plan_to_watch",
-      "status": "dropped",
-      "score": 0,
-      "signals": [
-        "next_up"
-      ],
-      "mal_url": "https://myanimelist.net/anime/31771"
-    },
     {
       "event_id": "20261224T000525669378Z-52211-plan_to_watch-to-removed",
       "detected_at": "2026-12-24T00:05:25.669378Z",
