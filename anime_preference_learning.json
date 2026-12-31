@@ -25085,6 +25085,27 @@
         "recorded_date": "2026-12-28",
         "evidence_status": "direct_user_explanation",
         "linked_hypothesis_ids": []
+      },
+      "post_watch_blood_c_disquiet_and_ig_craft_20261231": {
+        "id": "post_watch_blood_c_disquiet_and_ig_craft_20261231",
+        "mal_ids": [
+          10490
+        ],
+        "title": "Blood-C",
+        "event_id": "20261231T080710092316Z-10490-plan_to_watch-to-completed",
+        "kind": "work_specific_reaction",
+        "verbatim": "hade lite higurashi känsla av den från ep 3 och framåt tills det barkade. gillade hur allt var skevt. utöver det var det mest en ip där studio ig fick visa vad de kunde. plötsliga fontäner av blod efter ett hugg, måste vara ett arv av samurai filmer?",
+        "interpretation": "Fredrik uppskattade den skeva atmosfären och upplevde en likhet med Higurashi från avsnitt 3 och framåt fram till upplösningen. I övrigt ansåg han främst att Blood-C gav Production I.G. möjlighet att visa sitt hantverk. Han noterade stiliserad blodsprutning och undrade om dess filmhistoriska arv. MAL-betyg 7/10.",
+        "limitations": [
+          "Avser specifikt Blood-C; inget generellt smakomdöme om gore eller samurajfilm.",
+          "Fredrik gav inget entydigt omdöme om huruvida slutavslöjandet gjorde tidigare avsnitt mer sevärda.",
+          "Kopplingen till samurajfilm är en fråga om filmhistoria, inte en bekräftad direkt influens eller förklaring till betyget."
+        ],
+        "source": "post_watch_explicit_user_reply",
+        "source_message_id": "Sentinel_feb345f9c040819184953575071ec7dd",
+        "recorded_date": "2026-12-31",
+        "evidence_status": "direct_user_explanation",
+        "linked_hypothesis_ids": []
       }
     }
   }
