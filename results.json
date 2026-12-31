@@ -1,20 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:08:09.715984Z",
+  "updated_at": "2026-12-31T00:07:19.874814Z",
   "events": [
-    {
-      "event_id": "20261224T000525669378Z-52211-plan_to_watch-to-removed",
-      "detected_at": "2026-12-24T00:05:25.669378Z",
-      "mal_id": 52211,
-      "title": "Mashle",
-      "previous_status": "plan_to_watch",
-      "status": null,
-      "score": null,
-      "signals": [
-        "next_up"
-      ],
-      "mal_url": "https://myanimelist.net/anime/52211"
-    },
     {
       "event_id": "20261225T210501675822Z-6098-plan_to_watch-to-removed",
       "detected_at": "2026-12-25T21:05:01.675822Z",
