@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:07:11.326013Z",
+  "updated_at": "2026-12-31T08:07:10.092316Z",
   "events": [
     {
       "event_id": "20261225T210501675822Z-6098-plan_to_watch-to-removed",
@@ -28,6 +28,20 @@
         "post_watch"
       ],
       "mal_url": "https://myanimelist.net/anime/51958"
+    },
+    {
+      "event_id": "20261231T080710092316Z-10490-plan_to_watch-to-completed",
+      "detected_at": "2026-12-31T08:07:10.092316Z",
+      "mal_id": 10490,
+      "title": "Blood-C",
+      "previous_status": "plan_to_watch",
+      "status": "completed",
+      "score": 7,
+      "signals": [
+        "next_up",
+        "post_watch"
+      ],
+      "mal_url": "https://myanimelist.net/anime/10490"
     }
   ],
   "ptw_exits_pending": {
